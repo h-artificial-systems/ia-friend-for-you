@@ -10,7 +10,7 @@ Este repositório distribui **apenas os binários oficiais**. O código-fonte é
 - Baixe `IA-Friend-For-You-setup.zip`, extraia e execute `IA Friend For You_0.1.0_x64-setup.exe`.
 - Instalação **por usuário** (sem administrador / sem UAC).
 
-**SHA-256 do instalador (v0.1.0):** `4E36148DE7599E3F3F067CC60B7B11565BB6304F57A11C0B60EB4FCBA010332F`
+**SHA-256 do instalador (v0.1.0):** `FC0A9675E39136AE40BAAF65A14C8AE8AA87F74519E1D3347559107D1A40CC2E`
 
 ## O que ele faz
 
