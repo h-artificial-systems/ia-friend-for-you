@@ -1,27 +1,37 @@
-# IA Friend For You
+# IA Friend For You — Beta 0.1.0
 
-Programa desktop (Windows 10/11) da **H. Artificial Systems**: um companheiro de IA para Minecraft que roda na sua máquina, com memória local e permissões explícitas.
+> **Beta aberto (16/12/2026).** Programa desktop (Windows 10/11) da **H. Artificial Systems**: um companheiro de IA para Minecraft que roda na sua máquina, com memória local, permissões explícitas e um **modo assistente (sério)** que corta todo o terror.
 
-Este repositório distribui **apenas os binários oficiais**. O código-fonte é proprietário.
+Este repositório distribui **apenas os binários oficiais** (instalador, mod de Minecraft e extensão). O código-fonte é proprietário.
 
-## Baixar
+## Baixar (beta 0.1.0)
 
-- [Última versão](https://github.com/h-artificial-systems/ia-friend-for-you/releases/latest)
-- Baixe `IA-Friend-For-You-setup.zip`, extraia e execute `IA Friend For You_0.1.0_x64-setup.exe`.
-- Instalação **por usuário** (sem administrador / sem UAC).
+- [Release v0.1.0](https://github.com/h-artificial-systems/ia-friend-for-you/releases/tag/v0.1.0)
+- **Programa (Windows x64):** baixe `IA-Friend-For-You-setup.zip`, extraia e execute `IA Friend For You_0.1.0_x64-setup.exe`. Instalação **por usuário** (sem administrador / sem UAC).
 
-**SHA-256 do instalador (v0.1.0):** `FC0A9675E39136AE40BAAF65A14C8AE8AA87F74519E1D3347559107D1A40CC2E`
+| Asset | Tamanho | SHA-256 |
+| --- | --- | --- |
+| `IA-Friend-For-You-setup.zip` | 4.762.009 B | `350D450ECE573AA536FBF5E0CADE7215871910B71A1E6B7968C483439D8BBE26` |
+| `ia-friend-for-you-1.0.0.jar` (Forge 1.20.1) | 291.209 B | `FD16DE2560AB995A3D5303B7342DD3AD0309A0522D0BAF2CD8B288E9AC835489` |
+| `ia-friend-for-you-0.1.0.jar` (NeoForge 1.21.1) | 288.839 B | `4C1A5BAE05C3BD1A82E84720D10FD85B5BD8E835E8CF98AB15F2D93F2D045395` |
+| `ia-friend-for-you-extension-0.1.0.zip` | 53.740 B | `4E39A44A2C7C7F55E5EB581EDD4FD96FC236E490AF32ACF08D21338C7699BA28` |
+
+SHA-256 do instalador (`IA Friend For You_0.1.0_x64-setup.exe`): `F5CBDDD829C38300E1E081943F4EEA9F3CAFEF55FAC81D66C194FD412155F2B2`.
 
 ## O que ele faz
 
-- Companheiro único no Minecraft (Forge 1.20.1 / NeoForge 1.21.1), instalado pelo próprio programa em **Oficina / Mod**.
-- Conversa por voz/texto, lembra do jogador e reage ao mundo **somente com as permissões que você concede**.
-- O básico funciona offline; os recursos de IA usam o provedor que você configurar (ou um modelo local).
+- **Companheiro no Minecraft** (Forge 1.20.1 / NeoForge 1.21.1), instalado pelo próprio programa em **Oficina / Mod**. Ao instalar ou baixar o `.jar`, o programa pergunta se você quer ligar o **modo pet** e deixar ele **conhecer os mods instalados**.
+- **Modo pet:** fome, energia e sono caem com o tempo (inclusive com o app fechado). As barras aparecem **abaixo do rosto na tela principal** e numa tela de **Status** dentro do mod (botão `Status` na conversa, com barras e ícones).
+- **Terror que escala com rancor** e o **Livro de Convivência** (regras viram lei no jogo: não comer, não usar cheats). O **modo assistente (sério)** corta tudo: sustos, sentimentos, rostinhos e humor — no app, no Minecraft e na extensão.
+- **Extensão do Chrome:** orbe/painel flutuante em qualquer site, ações guiadas com confirmação e proteção para páginas sensíveis (banco, governo, e-mail, pagamento) e campos de senha/cartão.
+- **Voz, memória e perfil por jogador:** conversa por voz/texto, lembra do jogador e reage ao mundo **somente com as permissões que você concede**.
+- **BYOK:** o básico funciona offline; os recursos de IA usam o provedor que você configurar (ou um modelo local).
 
 ## Privacidade e consentimento
 
 - Nada é enviado sem consentimento explícito nas configurações.
 - Telemetria e treino são **opt-in**, com kill switch e escopo definido (sem senhas e sem o chat de outros jogadores).
+- A extensão não envia conteúdo de páginas sensíveis e não preenche senha, e-mail, telefone ou cartão.
 - Detalhes: [Política de Privacidade](https://ia-friend-for-you.web.app/privacidade.html).
 
 ## Requisitos
@@ -32,18 +42,18 @@ Este repositório distribui **apenas os binários oficiais**. O código-fonte é
 
 ## Desinstalação
 
-- Configurações do Windows -> Aplicativos -> IA Friend For You -> Desinstalar.
+- Configurações do Windows → Aplicativos → IA Friend For You → Desinstalar.
 - Seus dados ficam em `Documentos\IA Friend For You` e podem ser apagados manualmente.
 
 ## Segurança
 
 Este é um projeto **consentido**: o programa só atua na sua própria instalação do Minecraft, dentro das permissões concedidas, e possui um modo sério que desliga as brincadeiras. Ele **não** é malware, não coleta dados de terceiros e não age em servidores de outras pessoas sem permissão.
 
-Para relatar problemas de segurança, veja [SECURITY.md](SECURITY.md) ou escreva para `h.artificialsystems.suporte@gmail.com`.
+Riscos conhecidos do beta (documentados): a ponte local WebSocket é protegida por Origin (sites remotos são barrados), o plano pago funciona offline por até 7 dias (Founder 30 dias) vinculado ao `device_id`, e o instalador ainda não tem assinatura Authenticode. Para relatar problemas de segurança, veja [SECURITY.md](SECURITY.md) ou escreva para `h.artificialsystems.suporte@gmail.com`.
 
 ## Links
 
 - Site: https://ia-friend-for-you.web.app
+- Preços: https://ia-friend-for-you.web.app/precos.html
+- Diário de desenvolvimento: https://ia-friend-for-you.web.app/artigos/diario-de-desenvolvimento.html
 - YouTube: https://www.youtube.com/@H.ArtificialSystems
-- Modrinth: https://modrinth.com/mod/ia-friend-for-you
-- CurseForge: https://www.curseforge.com/minecraft/mc-mods/ia-friend-for-you
